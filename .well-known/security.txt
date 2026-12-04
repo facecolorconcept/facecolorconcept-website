@@ -1,0 +1,4 @@
+Contact: mailto:info@facecolorconcept.de
+Expires: 2027-12-04T00:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://facecolorconcept.de/.well-known/security.txt
