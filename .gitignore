@@ -1,0 +1,18 @@
+# Nie hochladen: Einstellungen von KI-Werkzeugen und Zugangsdaten
+.claude/
+settings.local.json
+.mcp.json
+CLAUDE.md
+.cursor/
+.vscode/
+.idea/
+.env*
+*.pem
+*.key
+id_rsa*
+node_modules/
+__pycache__/
+test-results/
+playwright-report/
+*.map
+.DS_Store
