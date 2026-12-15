@@ -398,3 +398,33 @@ html.angebot-vorbei .preis-alt{text-decoration:none;opacity:1;margin:0;font-weig
 .bewertung-seite .bew-logo{width:120px;height:120px;border-radius:50%;margin:0 auto 22px;box-shadow:0 0 0 2px var(--gold)}
 .sterne-gross{width:200px;height:40px;display:block;margin:0 auto 18px}
 .bew-klein{margin-top:18px;font-size:14px;color:var(--text-2)}
+
+/* Preisseite */
+.seitenkopf-kurz{padding:clamp(36px,6vw,72px) 0 clamp(28px,4vw,48px)}
+.seitenkopf-kurz h1{margin:10px 0 8px}
+.preisreiter{background:rgba(251,248,244,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rand)}
+.preisreiter .huelle{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.preisreiter .huelle::-webkit-scrollbar{display:none}
+.preisreiter a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--rand);background:#fff;color:var(--text);font-weight:700;font-size:14px;text-decoration:none}
+.preisreiter a:hover,.preisreiter a:focus-visible{border-color:var(--gold);background:var(--creme)}
+.preisreiter .i{color:var(--bronze)}
+.abschnitt-preise{padding-top:clamp(24px,4vw,48px)}
+.preisraster{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));align-items:start}
+.pgruppe{background:#fff;border:1px solid var(--rand);border-radius:22px;padding:22px 24px;scroll-margin-top:110px}
+.pgruppe-kopf{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+.pgruppe-kopf h2{display:flex;align-items:center;gap:12px;font-size:clamp(24px,3vw,30px);margin:0}
+.pgruppe-kopf h2 .i{color:var(--gold);width:28px;height:28px}
+.pgruppe-kopf a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--bronze);white-space:nowrap}
+.pliste{list-style:none;margin:0;padding:0}
+.pz{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px dashed var(--rand)}
+.pz:last-child{border-bottom:0}
+.pz-name{font-weight:600}
+.pz-name small{display:block;font-weight:400;font-size:14px;color:var(--text-2)}
+.pz-name .etikett{margin-left:8px;vertical-align:middle}
+.pz-preis{font-weight:700;white-space:nowrap;color:var(--text)}
+.pz-hervor{background:var(--creme);margin:0 -12px;padding:12px;border-radius:12px;border-bottom:0}
+.abschnitt-kopf .knopf{flex:none}
+
+/* Bedienung 15.12. */
+.knopf-text{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15px;color:var(--bronze);text-decoration:underline;text-underline-offset:3px;flex-basis:100%}
+.knopf-text .i{color:var(--bronze)}
