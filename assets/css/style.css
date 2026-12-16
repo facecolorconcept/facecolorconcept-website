@@ -387,6 +387,7 @@ html.angebot-vorbei .preis-alt{text-decoration:none;opacity:1;margin:0;font-weig
   .modelband a{padding:10px 16px;overflow:hidden}
 }
 #model{scroll-margin-top:96px}
+#kontakt{scroll-margin-top:96px}
 
 /* Google-Bewertung */
 .sterne{width:120px;height:24px;fill:var(--gold);flex:none}
