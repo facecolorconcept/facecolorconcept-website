@@ -21,6 +21,34 @@
     });
   }
 
+  // Reels: starten erst beim Antippen, auf dem Handy im Vollbild, immer nur eins gleichzeitig
+  var reels = document.querySelectorAll(".reel video");
+  reels.forEach(function (v) {
+    var knopf = document.createElement("button");
+    knopf.type = "button";
+    knopf.className = "reel-start";
+    knopf.setAttribute("aria-label", "Video abspielen: " + v.getAttribute("aria-label"));
+    v.controls = false;
+    v.parentNode.appendChild(knopf);
+    knopf.addEventListener("click", function () {
+      v.controls = true;
+      knopf.remove();
+      v.focus();
+      var start = v.play();
+      if (start) start.catch(function () {});
+      if (window.matchMedia("(max-width:760px)").matches && v.requestFullscreen) {
+        var voll = v.requestFullscreen();
+        if (voll) voll.catch(function () {});
+      }
+    });
+    v.addEventListener("play", function () {
+      reels.forEach(function (o) { if (o !== v) o.pause(); });
+    });
+    v.addEventListener("fullscreenchange", function () {
+      if (!document.fullscreenElement) v.pause();
+    });
+  });
+
   // Besucherzählung mit GoatCounter: ohne Cookies, ohne IP-Speicherung, nur auf der echten Domain
   if (location.hostname === "facecolorconcept.de" || location.hostname === "www.facecolorconcept.de") {
     if (navigator.doNotTrack === "1") return;
