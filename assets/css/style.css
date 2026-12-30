@@ -425,3 +425,26 @@ html.angebot-vorbei .preis-alt{text-decoration:none;opacity:1;margin:0;font-weig
 /* Bedienung 15.12. */
 .knopf-text{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15px;color:var(--bronze);text-decoration:underline;text-underline-offset:3px;flex-basis:100%}
 .knopf-text .i{color:var(--bronze)}
+/* Reels im Bereich Mein Studio */
+.reel-kati{flex:0 1 340px;margin:0 auto}
+.reel-kati .reel-start{align-content:end;padding-bottom:28px}
+.studio-raster{display:grid;grid-template-columns:minmax(0,1fr) 290px 290px;gap:28px;align-items:center}
+.studio-kopf{padding-right:24px}
+.studio-kopf .studio-text{margin-top:22px}
+.reel{margin:0;min-width:0}
+.reel-rahmen{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--creme);border:1px solid var(--gold)}
+.reel video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.reel figcaption{margin-top:12px;font-weight:700;line-height:1.4}
+.reel figcaption span{display:block;font-size:15px;font-weight:500;color:var(--text-2)}
+.reel-start{position:absolute;inset:0;width:100%;padding:0;border:0;background:transparent;cursor:pointer;display:grid;place-items:center}
+.reel-start:focus-visible{outline-offset:-6px;border-radius:var(--radius)}
+.reel-start::before{content:"";grid-area:1/1;width:72px;height:72px;border-radius:50%;background:rgba(251,248,244,.94);border:1px solid var(--gold)}
+.reel-start::after{content:"";grid-area:1/1;margin-left:6px;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent var(--bronze)}
+@media (max-width:980px){
+  .studio-raster{grid-template-columns:repeat(2,minmax(0,300px));justify-content:center;align-items:start;gap:28px 14px}
+  .studio-kopf{grid-column:1/-1;padding-right:0}
+}
+@media (max-width:640px){
+  .reel-start::before{width:56px;height:56px}
+  .reel-start::after{margin-left:5px;border-width:10px 0 10px 16px}
+}
